@@ -9,6 +9,7 @@ Before we start, let's make sure everything is prepared:
 ## Step 0 : Preparation ##
 
 To ensure less hassle, let's make sure you get the following ready first:
+
 0. Make sure you gave the [original MMOMV / MMOMZ wiki](https://github.com/samuelcardillo/MMORPGMaker-MV/wiki) a read and know [how to deploy it locally](https://github.com/samuelcardillo/MMORPGMaker-MV/wiki/%5BMakers%5D-Setup-your-project), as I won't repeat it below.
 1. Your finished / BETA MMOMV/MMOMZ project. (Note that each time you update the project, you need to export it again and copy/overwrite everything on your server)
 2. A working computer that is online 24/7, you can achieve this in multiple ways, such as on your own computer (You'll need to do Port Forwarding, as this is different for each router brand and I'm not a psychic, I'll just leave it here and let you do Google Search.), using a VPS (stands for Virtual Private Server, more details later on.), or using a cloud service like AWS (which is similar to the VPS option).
