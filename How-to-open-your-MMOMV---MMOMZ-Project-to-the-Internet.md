@@ -20,7 +20,8 @@ Firstly, let's get you a computer that'll be online 24/7, besides Port Forwardin
 
 For all purposes, we'll be going with a Windows VPS + IIS for this guide.
 
-#### Why Windows VPS + IIS?####
+#### Why Windows VPS + IIS?
+
 Sure, if you actually go search for VPS, you may notice that they provides Linux VPS by default, and there would be lots of articles telling you why Linux is better (and cheaper). However, in this case, you may not be that savvy on running a VPS (or you probably don't need this guide) and I'm here just providing you with a way that most will find familiar and works. 
 
 As for the IIS part: Sure, Ngnix and Apache will also work on that regard as a Web Server, but again, everything in IIS can be configured through a Graphic Interface, plus, it comes with Windows Server so why not.
